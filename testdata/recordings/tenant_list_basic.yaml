@@ -1,0 +1,65 @@
+---
+version: 2
+interactions:
+    - id: 0
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 0
+        host: REDACTED.teams.auth0.com
+        form:
+            sort:
+                - created_at:-1
+            take:
+                - "3"
+        headers:
+            Auth0-Client:
+                - eyJuYW1lIjoidGVhbXMtZ28iLCJ2ZXJzaW9uIjoidjEuMC4wLWJldGEuMCIsImVudiI6eyJnbyI6ImdvMS4yNi40In19
+            Authorization:
+                - REDACTED
+            Content-Type:
+                - application/json
+            User-Agent:
+                - teams-go/v1.0.0-beta.0
+        url: https://REDACTED.teams.auth0.com/api/v1/tenants?sort=created_at%3A-1&take=3
+        method: GET
+      response:
+        proto: HTTP/2.0
+        proto_major: 2
+        proto_minor: 0
+        content_length: -1
+        uncompressed: true
+        body: '{"tenants":[{"tenant_id":"6c68202b-7d51-49fc-8f27-d0f0aaefd8a3","tenant_name":"redacted-tenant-3","domain":"redacted-tenant.test.auth0.com","environment":"TUS-1","environment_tag":"development","locality":"tus","created_at":"2026-11-06T11:33:37.843Z"},{"tenant_id":"4c508707-4c7d-477e-a939-dd712557aa31","tenant_name":"redacted-tenant-4","domain":"redacted-tenant.test.auth0.com","environment":"TUS-1","environment_tag":"development","locality":"tus","created_at":"2026-11-06T10:20:33.618Z"},{"tenant_id":"9c692865-4c1f-4f92-bf4a-b146c1fab346","tenant_name":"redacted-tenant-5","domain":"redacted-tenant.test.auth0.com","environment":"TUS-1","environment_tag":"development","locality":"tus","created_at":"2026-11-06T09:59:27.901Z"}],"next":"Fe26.2*PAG_1793868543*61c2d447ee6ce279c55da71d9bd7c9a484824135b845cec04e21c69302e738f7*yQEMZY_sVCiUhbYJsD_l2Q*JVYMMp8rqo-hRrd4LrMenxqT2dMV8BtHpwqzmJW_PhKIsRtX5-IM1F2NZDrbCdBqq5VhD_hNkbanzzL_5oMcNySvPlFTLSxTdS2Hemz7VlCKrR9-0c6ePxX8IlSrQSDHEY7rdeKf5KsMeo-kwim4QQ*1794322510669*678e0bb2286199a77146851736d7e61bd05a58054cee2da61ab2e94ac27a4f26*HNU7l-EMHgvpv3D8ryOixnyvqAXin1EHaORYK5ykfuA"}'
+        headers:
+            Alt-Svc:
+                - h3=":443"; ma=86400
+            Cache-Control:
+                - no-cache
+            Cf-Cache-Status:
+                - DYNAMIC
+            Cf-Ray:
+                - a57da82a5d96d7e5-DEL
+            Content-Type:
+                - application/json; charset=utf-8
+            Date:
+                - Mon, 09 Nov 2026 14:55:10 GMT
+            Server:
+                - cloudflare
+            Strict-Transport-Security:
+                - max-age=10368000; includeSubDomains
+            Vary:
+                - accept-encoding
+            X-Auth0-L:
+                - "53"
+            X-Content-Type-Options:
+                - nosniff
+            X-Ratelimit-Limit:
+                - "30"
+            X-Ratelimit-Remaining:
+                - "29"
+            X-Ratelimit-Reset:
+                - "1794236111"
+        status: 200 OK
+        code: 200
+        duration: 385.885625ms

@@ -1,0 +1,22 @@
+---
+page_title: "{{.ProviderShortName}} Provider"
+subcategory: ""
+description: |-
+{{ .Description | plainmarkdown | trimspace | prefixlines "  " }}
+---
+
+# {{.ProviderShortName}} Provider
+
+{{ .Description | trimspace }}
+
+## Requirements
+
+This provider requires Terraform 1.11 or later, or OpenTofu 1.11 or later, because `admin_email` on
+`teams_tenant` is a write-only attribute. Discovering existing tenants with `terraform query` requires
+Terraform 1.14 or later. OpenTofu does not support `query` yet.
+
+## Example Usage
+
+{{ tffile "examples/provider/provider.tf" }}
+
+{{ .SchemaMarkdown | trimspace }}

@@ -1,0 +1,259 @@
+---
+version: 2
+interactions:
+    - id: 0
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 87
+        host: REDACTED.teams.auth0.com
+        body: '{"admin_email":"redacted@example.com","locality":"sus","environment_tag":"development"}'
+        headers:
+            Authorization:
+                - REDACTED
+            Content-Type:
+                - application/json
+        url: https://REDACTED.teams.auth0.com/api/v1/tenants
+        method: POST
+      response:
+        proto: HTTP/2.0
+        proto_major: 2
+        proto_minor: 0
+        content_length: 432
+        body: '{"tenant_id":"79bbabb6-bd6d-43d2-9745-ce3a2abc5e21","tenant_name":"tenant-cfiic08","domain":"redacted-tenant.test.auth0.com","environment_tag":"development","locality":"sus","environment":"SUS-1","created_at":"2026-06-15T12:27:41.329Z","management_client":{"client_name":"Management Client - Teams API","client_id":"REDACTED_CLIENT_ID","client_secret":"REDACTED_CLIENT_SECRET"}}'
+        headers:
+            Alt-Svc:
+                - h3=":443"; ma=86400
+            Cache-Control:
+                - no-cache
+            Cf-Cache-Status:
+                - DYNAMIC
+            Cf-Ray:
+                - a0c191f84dcc5a1d-DEL
+            Content-Length:
+                - "432"
+            Content-Type:
+                - application/json; charset=utf-8
+            Date:
+                - Mon, 15 Jun 2026 12:27:41 GMT
+            Server:
+                - cloudflare
+            Strict-Transport-Security:
+                - max-age=10368000; includeSubDomains
+            X-Auth0-L:
+                - "0.983"
+            X-Content-Type-Options:
+                - nosniff
+            X-Ratelimit-Limit:
+                - "15"
+            X-Ratelimit-Remaining:
+                - "14"
+            X-Ratelimit-Reset:
+                - "1781526461"
+        status: 201 Created
+        code: 201
+        duration: 1.239114583s
+    - id: 1
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 0
+        host: REDACTED.teams.auth0.com
+        headers:
+            Authorization:
+                - REDACTED
+            Content-Type:
+                - application/json
+        url: https://REDACTED.teams.auth0.com/api/v1/tenants/79bbabb6-bd6d-43d2-9745-ce3a2abc5e21
+        method: GET
+      response:
+        proto: HTTP/2.0
+        proto_major: 2
+        proto_minor: 0
+        content_length: -1
+        uncompressed: true
+        body: '{"tenant_id":"79bbabb6-bd6d-43d2-9745-ce3a2abc5e21","tenant_name":"tenant-cfiic08","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","locality":"sus","environment_tag":"development","created_at":"2026-06-15T12:27:41.329Z"}'
+        headers:
+            Alt-Svc:
+                - h3=":443"; ma=86400
+            Cache-Control:
+                - no-cache
+            Cf-Cache-Status:
+                - DYNAMIC
+            Cf-Ray:
+                - a0c19207c8095a1d-DEL
+            Content-Type:
+                - application/json; charset=utf-8
+            Date:
+                - Mon, 15 Jun 2026 12:27:42 GMT
+            Server:
+                - cloudflare
+            Strict-Transport-Security:
+                - max-age=10368000; includeSubDomains
+            X-Auth0-L:
+                - "0.019"
+            X-Content-Type-Options:
+                - nosniff
+            X-Ratelimit-Limit:
+                - "15"
+            X-Ratelimit-Remaining:
+                - "14"
+            X-Ratelimit-Reset:
+                - "1781526463"
+        status: 200 OK
+        code: 200
+        duration: 277.58725ms
+    - id: 2
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 0
+        host: REDACTED.teams.auth0.com
+        headers:
+            Authorization:
+                - REDACTED
+            Content-Type:
+                - application/json
+        url: https://REDACTED.teams.auth0.com/api/v1/tenants/79bbabb6-bd6d-43d2-9745-ce3a2abc5e21
+        method: GET
+      response:
+        proto: HTTP/2.0
+        proto_major: 2
+        proto_minor: 0
+        content_length: -1
+        uncompressed: true
+        body: '{"tenant_id":"79bbabb6-bd6d-43d2-9745-ce3a2abc5e21","tenant_name":"tenant-cfiic08","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","locality":"sus","environment_tag":"development","created_at":"2026-06-15T12:27:41.329Z"}'
+        headers:
+            Alt-Svc:
+                - h3=":443"; ma=86400
+            Cache-Control:
+                - no-cache
+            Cf-Cache-Status:
+                - DYNAMIC
+            Cf-Ray:
+                - a0c1920c8b5a5a1d-DEL
+            Content-Type:
+                - application/json; charset=utf-8
+            Date:
+                - Mon, 15 Jun 2026 12:27:43 GMT
+            Server:
+                - cloudflare
+            Strict-Transport-Security:
+                - max-age=10368000; includeSubDomains
+            X-Auth0-L:
+                - "0.020"
+            X-Content-Type-Options:
+                - nosniff
+            X-Ratelimit-Limit:
+                - "15"
+            X-Ratelimit-Remaining:
+                - "14"
+            X-Ratelimit-Reset:
+                - "1781526464"
+        status: 200 OK
+        code: 200
+        duration: 271.853125ms
+    - id: 3
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 0
+        host: REDACTED.teams.auth0.com
+        headers:
+            Authorization:
+                - REDACTED
+            Content-Type:
+                - application/json
+        url: https://REDACTED.teams.auth0.com/api/v1/tenants/79bbabb6-bd6d-43d2-9745-ce3a2abc5e21
+        method: GET
+      response:
+        proto: HTTP/2.0
+        proto_major: 2
+        proto_minor: 0
+        content_length: -1
+        uncompressed: true
+        body: '{"tenant_id":"79bbabb6-bd6d-43d2-9745-ce3a2abc5e21","tenant_name":"tenant-cfiic08","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","locality":"sus","environment_tag":"development","created_at":"2026-06-15T12:27:41.329Z"}'
+        headers:
+            Alt-Svc:
+                - h3=":443"; ma=86400
+            Cache-Control:
+                - no-cache
+            Cf-Cache-Status:
+                - DYNAMIC
+            Cf-Ray:
+                - a0c192114e785a1d-DEL
+            Content-Type:
+                - application/json; charset=utf-8
+            Date:
+                - Mon, 15 Jun 2026 12:27:44 GMT
+            Server:
+                - cloudflare
+            Strict-Transport-Security:
+                - max-age=10368000; includeSubDomains
+            X-Auth0-L:
+                - "0.020"
+            X-Content-Type-Options:
+                - nosniff
+            X-Ratelimit-Limit:
+                - "15"
+            X-Ratelimit-Remaining:
+                - "14"
+            X-Ratelimit-Reset:
+                - "1781526465"
+        status: 200 OK
+        code: 200
+        duration: 777.3645ms
+    - id: 4
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 0
+        host: REDACTED.teams.auth0.com
+        headers:
+            Authorization:
+                - REDACTED
+            Content-Type:
+                - application/json
+        url: https://REDACTED.teams.auth0.com/api/v1/tenants/79bbabb6-bd6d-43d2-9745-ce3a2abc5e21
+        method: DELETE
+      response:
+        proto: HTTP/2.0
+        proto_major: 2
+        proto_minor: 0
+        content_length: 0
+        body: ""
+        headers:
+            Alt-Svc:
+                - h3=":443"; ma=86400
+            Cache-Control:
+                - no-cache
+            Cf-Cache-Status:
+                - DYNAMIC
+            Cf-Ray:
+                - a0c1921c2d6e5a1d-DEL
+            Date:
+                - Mon, 15 Jun 2026 12:27:48 GMT
+            Server:
+                - cloudflare
+            Strict-Transport-Security:
+                - max-age=10368000; includeSubDomains
+            Vary:
+                - accept-encoding
+            X-Auth0-L:
+                - "2.308"
+            X-Content-Type-Options:
+                - nosniff
+            X-Ratelimit-Limit:
+                - "15"
+            X-Ratelimit-Remaining:
+                - "14"
+            X-Ratelimit-Reset:
+                - "1781526467"
+        status: 204 No Content
+        code: 204
+        duration: 2.642229875s

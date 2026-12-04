@@ -1,0 +1,171 @@
+---
+version: 2
+interactions:
+    - id: 0
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 0
+        host: REDACTED.teams.auth0.com
+        form:
+            sort:
+                - created_at:-1
+            take:
+                - "1"
+        headers:
+            Authorization:
+                - REDACTED
+            Content-Type:
+                - application/json
+        url: https://REDACTED.teams.auth0.com/api/v1/tenants?sort=created_at%3A-1&take=1
+        method: GET
+      response:
+        proto: HTTP/2.0
+        proto_major: 2
+        proto_minor: 0
+        content_length: -1
+        uncompressed: true
+        body: '{"tenants":[{"tenant_id":"b595986f-14ec-4b02-a1dc-92e0b510ad4e","tenant_name":"redacted-tenant-1","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","environment_tag":"development","locality":"sus","created_at":"2026-06-30T07:19:42.753Z"}],"next":"Fe26.2*PAG_1782345236*55ac9ad20207d1a3a1915c613a6a7d75134b8c762ed494575652d036cfae159d*Z9G_2dJohVbJ62OERgKwvQ*8CSM9b5D3_fdGETZO5-JabTjhUMFBuI65mMi9_y9KwRSFLdGExXu-4jvQim-T9yclxfcEiCV0-7egcCYFhfOS_5fOCXKj1IEidPOlC6J0GjUo2anc8eLi2oahoyC9qQhaQ6VrMwvuk3LUgkRrRh6MQ*1782894413604*de2e691fe0a0543b9b4cc55fded6f145cb5598dc1fc4fc02c7947f941c1e2009*3eC1TwreMfzpmC5VAeetvzr2z6EBIW3sG30JRkEDXDo"}'
+        headers:
+            Alt-Svc:
+                - h3=":443"; ma=86400
+            Cache-Control:
+                - no-cache
+            Cf-Cache-Status:
+                - DYNAMIC
+            Cf-Ray:
+                - a13bc9e3ec2d123b-DEL
+            Content-Type:
+                - application/json; charset=utf-8
+            Date:
+                - Tue, 30 Jun 2026 08:26:53 GMT
+            Server:
+                - cloudflare
+            Strict-Transport-Security:
+                - max-age=10368000; includeSubDomains
+            X-Auth0-L:
+                - "0.019"
+            X-Content-Type-Options:
+                - nosniff
+            X-Ratelimit-Limit:
+                - "15"
+            X-Ratelimit-Remaining:
+                - "14"
+            X-Ratelimit-Reset:
+                - "1782808014"
+        status: 200 OK
+        code: 200
+        duration: 321.309834ms
+    - id: 1
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 0
+        host: REDACTED.teams.auth0.com
+        form:
+            sort:
+                - created_at:-1
+            take:
+                - "1"
+        headers:
+            Authorization:
+                - REDACTED
+            Content-Type:
+                - application/json
+        url: https://REDACTED.teams.auth0.com/api/v1/tenants?sort=created_at%3A-1&take=1
+        method: GET
+      response:
+        proto: HTTP/2.0
+        proto_major: 2
+        proto_minor: 0
+        content_length: -1
+        uncompressed: true
+        body: '{"tenants":[{"tenant_id":"b595986f-14ec-4b02-a1dc-92e0b510ad4e","tenant_name":"redacted-tenant-1","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","environment_tag":"development","locality":"sus","created_at":"2026-06-30T07:19:42.753Z"}],"next":"Fe26.2*PAG_1782345236*fd9b9b0912af41d0dca37f8f03a8f425eb38535c555f81dc09b5248668b523cb*-Z9j4eT6kyX0l3iNzwY2CQ*xT2iiYqkZIwfB8x5zd6SmhPNTX_IoP35M1umbNv7giUPUQhG5tVdyUH_OOPGrOVpDRO-q9geHxvf-DdDRkxjzdUlArW-yyQaaXi0L_hJvS3UBew8idPZxZaYz_BxL8H_yxB6yewGWDZZ2tuHko7O3g*1782894414360*efb81fc4af9ac4f5426ddd7baad37dd3a01a44038f9a98c76e7f9a3c1ef25bef*kCjrR3W73YZ8cdh--45kR-ZgHRd2Pi_-SyydwFbNQbQ"}'
+        headers:
+            Alt-Svc:
+                - h3=":443"; ma=86400
+            Cache-Control:
+                - no-cache
+            Cf-Cache-Status:
+                - DYNAMIC
+            Cf-Ray:
+                - a13bc9e8aee0123b-DEL
+            Content-Type:
+                - application/json; charset=utf-8
+            Date:
+                - Tue, 30 Jun 2026 08:26:54 GMT
+            Server:
+                - cloudflare
+            Strict-Transport-Security:
+                - max-age=10368000; includeSubDomains
+            X-Auth0-L:
+                - "0.018"
+            X-Content-Type-Options:
+                - nosniff
+            X-Ratelimit-Limit:
+                - "15"
+            X-Ratelimit-Remaining:
+                - "14"
+            X-Ratelimit-Reset:
+                - "1782808015"
+        status: 200 OK
+        code: 200
+        duration: 291.115458ms
+    - id: 2
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 0
+        host: REDACTED.teams.auth0.com
+        form:
+            sort:
+                - created_at:-1
+            take:
+                - "1"
+        headers:
+            Authorization:
+                - REDACTED
+            Content-Type:
+                - application/json
+        url: https://REDACTED.teams.auth0.com/api/v1/tenants?sort=created_at%3A-1&take=1
+        method: GET
+      response:
+        proto: HTTP/2.0
+        proto_major: 2
+        proto_minor: 0
+        content_length: -1
+        uncompressed: true
+        body: '{"tenants":[{"tenant_id":"b595986f-14ec-4b02-a1dc-92e0b510ad4e","tenant_name":"redacted-tenant-1","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","environment_tag":"development","locality":"sus","created_at":"2026-06-30T07:19:42.753Z"}],"next":"Fe26.2*PAG_1782345236*a37d2c71148b026fc3f98bb2faea8415602eb88b694b88677b8d3a967aa6d5fd*czOn9fwVkmLYzCrjicGcWQ*peYwOoj11ktwjrHanEGIRqITbYsDzBLExKVeyLkhWkl9NtApk_KfJ4ULXyTSrg02dHuAKPU6S_lAKbN7O0W1FSmd6uTKa_-nJ0WiIn_ay1iQXItPN2XNuDiULzadjD5IM2lvTWjDSHCcgJcezhUKfg*1782894415035*3bd216f1601068b3a6c6a473a93a936ebbbe9814e42d58de6a3ac2dbc23e31a2*3TK4OgOS_BKx8dmBXVO0LJrhtaxyWEjhWv2CIFIN5ZM"}'
+        headers:
+            Alt-Svc:
+                - h3=":443"; ma=86400
+            Cache-Control:
+                - no-cache
+            Cf-Cache-Status:
+                - DYNAMIC
+            Cf-Ray:
+                - a13bc9ecefc4123b-DEL
+            Content-Type:
+                - application/json; charset=utf-8
+            Date:
+                - Tue, 30 Jun 2026 08:26:55 GMT
+            Server:
+                - cloudflare
+            Strict-Transport-Security:
+                - max-age=10368000; includeSubDomains
+            X-Auth0-L:
+                - "0.020"
+            X-Content-Type-Options:
+                - nosniff
+            X-Ratelimit-Limit:
+                - "15"
+            X-Ratelimit-Remaining:
+                - "14"
+            X-Ratelimit-Reset:
+                - "1782808016"
+        status: 200 OK
+        code: 200
+        duration: 301.204209ms

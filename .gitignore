@@ -1,0 +1,18 @@
+terraform-provider-teams
+*.tfstate
+*.tfstate.*
+.terraform/
+dist/
+coverage.out
+coverage.html
+.terraformrc
+vendor/
+*.exe
+.DS_Store
+terraform.tfvars
+# Local development scratch area; not part of the published provider.
+dev/
+
+# Local credentials; never commit.
+.env
+.env.*

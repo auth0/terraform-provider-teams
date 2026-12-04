@@ -1,0 +1,208 @@
+---
+version: 2
+interactions:
+    - id: 0
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 136
+        host: REDACTED.teams.auth0.com
+        body: '{"tenant_name":"tf-acc-test-full","admin_email":"redacted@example.com","locality":"sus","environment_tag":"staging"}'
+        headers:
+            Authorization:
+                - REDACTED
+            Content-Type:
+                - application/json
+        url: https://REDACTED.teams.auth0.com/api/v1/tenants
+        method: POST
+      response:
+        proto: HTTP/2.0
+        proto_major: 2
+        proto_minor: 0
+        content_length: 472
+        body: '{"tenant_id":"08bef1a6-1e9b-4b5f-8963-8fea7cc08b87","tenant_name":"tf-acc-test-full","domain":"redacted-tenant.test.auth0.com","environment_tag":"staging","locality":"sus","environment":"SUS-1","created_at":"2026-06-15T12:35:29.570Z","management_client":{"client_name":"Management Client - Teams API","client_id":"REDACTED_CLIENT_ID","client_secret":"REDACTED_CLIENT_SECRET"}}'
+        headers:
+            Alt-Svc:
+                - h3=":443"; ma=86400
+            Cache-Control:
+                - no-cache
+            Cf-Cache-Status:
+                - DYNAMIC
+            Cf-Ray:
+                - a0c19d6688f1b276-DEL
+            Content-Length:
+                - "472"
+            Content-Type:
+                - application/json; charset=utf-8
+            Date:
+                - Mon, 15 Jun 2026 12:35:29 GMT
+            Server:
+                - cloudflare
+            Strict-Transport-Security:
+                - max-age=10368000; includeSubDomains
+            X-Auth0-L:
+                - "1.014"
+            X-Content-Type-Options:
+                - nosniff
+            X-Ratelimit-Limit:
+                - "15"
+            X-Ratelimit-Remaining:
+                - "14"
+            X-Ratelimit-Reset:
+                - "1781526929"
+        status: 201 Created
+        code: 201
+        duration: 1.280715208s
+    - id: 1
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 0
+        host: REDACTED.teams.auth0.com
+        headers:
+            Authorization:
+                - REDACTED
+            Content-Type:
+                - application/json
+        url: https://REDACTED.teams.auth0.com/api/v1/tenants/08bef1a6-1e9b-4b5f-8963-8fea7cc08b87
+        method: GET
+      response:
+        proto: HTTP/2.0
+        proto_major: 2
+        proto_minor: 0
+        content_length: -1
+        uncompressed: true
+        body: '{"tenant_id":"08bef1a6-1e9b-4b5f-8963-8fea7cc08b87","tenant_name":"tf-acc-test-full","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","locality":"sus","environment_tag":"staging","created_at":"2026-06-15T12:35:29.570Z"}'
+        headers:
+            Alt-Svc:
+                - h3=":443"; ma=86400
+            Cache-Control:
+                - no-cache
+            Cf-Cache-Status:
+                - DYNAMIC
+            Cf-Ray:
+                - a0c19d76be03b276-DEL
+            Content-Type:
+                - application/json; charset=utf-8
+            Date:
+                - Mon, 15 Jun 2026 12:35:31 GMT
+            Server:
+                - cloudflare
+            Strict-Transport-Security:
+                - max-age=10368000; includeSubDomains
+            X-Auth0-L:
+                - "0.021"
+            X-Content-Type-Options:
+                - nosniff
+            X-Ratelimit-Limit:
+                - "15"
+            X-Ratelimit-Remaining:
+                - "14"
+            X-Ratelimit-Reset:
+                - "1781526932"
+        status: 200 OK
+        code: 200
+        duration: 358.032084ms
+    - id: 2
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 0
+        host: REDACTED.teams.auth0.com
+        headers:
+            Authorization:
+                - REDACTED
+            Content-Type:
+                - application/json
+        url: https://REDACTED.teams.auth0.com/api/v1/tenants/08bef1a6-1e9b-4b5f-8963-8fea7cc08b87
+        method: GET
+      response:
+        proto: HTTP/2.0
+        proto_major: 2
+        proto_minor: 0
+        content_length: -1
+        uncompressed: true
+        body: '{"tenant_id":"08bef1a6-1e9b-4b5f-8963-8fea7cc08b87","tenant_name":"tf-acc-test-full","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","locality":"sus","environment_tag":"staging","created_at":"2026-06-15T12:35:29.570Z"}'
+        headers:
+            Alt-Svc:
+                - h3=":443"; ma=86400
+            Cache-Control:
+                - no-cache
+            Cf-Cache-Status:
+                - DYNAMIC
+            Cf-Ray:
+                - a0c19d7c7a93b276-DEL
+            Content-Type:
+                - application/json; charset=utf-8
+            Date:
+                - Mon, 15 Jun 2026 12:35:32 GMT
+            Server:
+                - cloudflare
+            Strict-Transport-Security:
+                - max-age=10368000; includeSubDomains
+            X-Auth0-L:
+                - "0.024"
+            X-Content-Type-Options:
+                - nosniff
+            X-Ratelimit-Limit:
+                - "15"
+            X-Ratelimit-Remaining:
+                - "14"
+            X-Ratelimit-Reset:
+                - "1781526933"
+        status: 200 OK
+        code: 200
+        duration: 287.120583ms
+    - id: 3
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 0
+        host: REDACTED.teams.auth0.com
+        headers:
+            Authorization:
+                - REDACTED
+            Content-Type:
+                - application/json
+        url: https://REDACTED.teams.auth0.com/api/v1/tenants/08bef1a6-1e9b-4b5f-8963-8fea7cc08b87
+        method: DELETE
+      response:
+        proto: HTTP/2.0
+        proto_major: 2
+        proto_minor: 0
+        content_length: 0
+        body: ""
+        headers:
+            Alt-Svc:
+                - h3=":443"; ma=86400
+            Cache-Control:
+                - no-cache
+            Cf-Cache-Status:
+                - DYNAMIC
+            Cf-Ray:
+                - a0c19d810cfeb276-DEL
+            Date:
+                - Mon, 15 Jun 2026 12:35:35 GMT
+            Server:
+                - cloudflare
+            Strict-Transport-Security:
+                - max-age=10368000; includeSubDomains
+            Vary:
+                - accept-encoding
+            X-Auth0-L:
+                - "2.462"
+            X-Content-Type-Options:
+                - nosniff
+            X-Ratelimit-Limit:
+                - "15"
+            X-Ratelimit-Remaining:
+                - "14"
+            X-Ratelimit-Reset:
+                - "1781526933"
+        status: 204 No Content
+        code: 204
+        duration: 2.721840125s

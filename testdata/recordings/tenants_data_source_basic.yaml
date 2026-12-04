@@ -1,0 +1,177 @@
+---
+version: 2
+interactions:
+    - id: 0
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 0
+        host: REDACTED.teams.auth0.com
+        form:
+            sort:
+                - created_at:-1
+            take:
+                - "5"
+        headers:
+            Authorization:
+                - REDACTED
+            Content-Type:
+                - application/json
+        url: https://REDACTED.teams.auth0.com/api/v1/tenants?sort=created_at%3A-1&take=5
+        method: GET
+      response:
+        proto: HTTP/2.0
+        proto_major: 2
+        proto_minor: 0
+        content_length: -1
+        uncompressed: true
+        body: '{"tenants":[{"tenant_id":"b595986f-14ec-4b02-a1dc-92e0b510ad4e","tenant_name":"redacted-tenant-1","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","environment_tag":"development","locality":"sus","created_at":"2026-06-30T07:19:42.753Z"},{"tenant_id":"3c793c21-6e2b-4933-8b74-a49a2ac10fc9","tenant_name":"tenant-t44zk6h","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","environment_tag":"development","locality":"sus","created_at":"2026-06-30T05:20:43.869Z"},{"tenant_id":"a99280f4-01bf-43bd-98ab-b36b500f0e61","tenant_name":"tenant-6c9edz8","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","environment_tag":"development","locality":"sus","created_at":"2026-06-30T05:20:43.713Z"},{"tenant_id":"6eb3ce8e-25e9-4dd7-ab99-928cbcf615a9","tenant_name":"tenant-ht94hus","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","environment_tag":"development","locality":"sus","created_at":"2026-06-30T05:20:43.671Z"},{"tenant_id":"4b820dce-d682-46c3-9d18-c6b09aa97b63","tenant_name":"redacted-tenant-2","domain":"redacted-tenant.test.auth0.com","environment":"stage-space-aws-0227","locality":"virginia","created_at":"2026-06-29T23:24:43.586Z"}],"next":"Fe26.2*PAG_1782345236*3c2ca5b6fcee739c64fcd5d2e2f92ce0ae8427ae7e5234a8fbfdaf5e9346f69d*TdtClrdbyCBN08xuet8rWg*JYRbRpiWWLlZVobQQClUPl04iesdHOydeX3YoJc0ePmBGwOqsNJ0lXKbCx5L0a54xHXeUNO5UOLV57Rp2KZ0PKMvio7E3wdi0aDdwYb0yUpETqYccY3RNjHHuVfJDvLy14I-ZGl1JKgcF6zF4W_m-w*1782894410637*316db3464dfbcdf50f72a4016e9d9658d1b214895c9579a88463b9da5f0632e0*UDsIp3sWc5IncyM0R79czcGwPxbTOFNDuKv3OpbiQWk"}'
+        headers:
+            Alt-Svc:
+                - h3=":443"; ma=86400
+            Cache-Control:
+                - no-cache
+            Cf-Cache-Status:
+                - DYNAMIC
+            Cf-Ray:
+                - a13bc9d15cd8123b-DEL
+            Content-Type:
+                - application/json; charset=utf-8
+            Date:
+                - Tue, 30 Jun 2026 08:26:50 GMT
+            Server:
+                - cloudflare
+            Strict-Transport-Security:
+                - max-age=10368000; includeSubDomains
+            Vary:
+                - accept-encoding
+            X-Auth0-L:
+                - "0.019"
+            X-Content-Type-Options:
+                - nosniff
+            X-Ratelimit-Limit:
+                - "15"
+            X-Ratelimit-Remaining:
+                - "14"
+            X-Ratelimit-Reset:
+                - "1782808011"
+        status: 200 OK
+        code: 200
+        duration: 405.365666ms
+    - id: 1
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 0
+        host: REDACTED.teams.auth0.com
+        form:
+            sort:
+                - created_at:-1
+            take:
+                - "5"
+        headers:
+            Authorization:
+                - REDACTED
+            Content-Type:
+                - application/json
+        url: https://REDACTED.teams.auth0.com/api/v1/tenants?sort=created_at%3A-1&take=5
+        method: GET
+      response:
+        proto: HTTP/2.0
+        proto_major: 2
+        proto_minor: 0
+        content_length: -1
+        uncompressed: true
+        body: '{"tenants":[{"tenant_id":"b595986f-14ec-4b02-a1dc-92e0b510ad4e","tenant_name":"redacted-tenant-1","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","environment_tag":"development","locality":"sus","created_at":"2026-06-30T07:19:42.753Z"},{"tenant_id":"3c793c21-6e2b-4933-8b74-a49a2ac10fc9","tenant_name":"tenant-t44zk6h","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","environment_tag":"development","locality":"sus","created_at":"2026-06-30T05:20:43.869Z"},{"tenant_id":"a99280f4-01bf-43bd-98ab-b36b500f0e61","tenant_name":"tenant-6c9edz8","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","environment_tag":"development","locality":"sus","created_at":"2026-06-30T05:20:43.713Z"},{"tenant_id":"6eb3ce8e-25e9-4dd7-ab99-928cbcf615a9","tenant_name":"tenant-ht94hus","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","environment_tag":"development","locality":"sus","created_at":"2026-06-30T05:20:43.671Z"},{"tenant_id":"4b820dce-d682-46c3-9d18-c6b09aa97b63","tenant_name":"redacted-tenant-2","domain":"redacted-tenant.test.auth0.com","environment":"stage-space-aws-0227","locality":"virginia","created_at":"2026-06-29T23:24:43.586Z"}],"next":"Fe26.2*PAG_1782345236*681174ca502335b1cb48d4f0608bf59812018118ecdf8f525b1475bf75fd0245*Dn6GBth4qgxJvyFCH3ZCyA*5ILxTsWO2r7a6gMyF9UpNOdUub6C2wd1ySYDyT4e3wD_EF8bZFlioswEe6lzIsooGz86FN_sSzweUTYEp0El71QWY9gi8f4W1UCS6rHx0QZTE5JCfiEQxoxEPHy2SYPhgT2TlbGrvD3SKaiCoa2UNQ*1782894411670*3cd8ae58c0ab7664af38f6ca33727bbdd92e1a2f5c683962b9b77c172ebb0907*YL6XczzSC-YyQQd9tT_YevC3qUOdUmsb_Df3VNjlxVQ"}'
+        headers:
+            Alt-Svc:
+                - h3=":443"; ma=86400
+            Cache-Control:
+                - no-cache
+            Cf-Cache-Status:
+                - DYNAMIC
+            Cf-Ray:
+                - a13bc9d70920123b-DEL
+            Content-Type:
+                - application/json; charset=utf-8
+            Date:
+                - Tue, 30 Jun 2026 08:26:51 GMT
+            Server:
+                - cloudflare
+            Strict-Transport-Security:
+                - max-age=10368000; includeSubDomains
+            Vary:
+                - accept-encoding
+            X-Auth0-L:
+                - "0.020"
+            X-Content-Type-Options:
+                - nosniff
+            X-Ratelimit-Limit:
+                - "15"
+            X-Ratelimit-Remaining:
+                - "14"
+            X-Ratelimit-Reset:
+                - "1782808012"
+        status: 200 OK
+        code: 200
+        duration: 488.905417ms
+    - id: 2
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 0
+        host: REDACTED.teams.auth0.com
+        form:
+            sort:
+                - created_at:-1
+            take:
+                - "5"
+        headers:
+            Authorization:
+                - REDACTED
+            Content-Type:
+                - application/json
+        url: https://REDACTED.teams.auth0.com/api/v1/tenants?sort=created_at%3A-1&take=5
+        method: GET
+      response:
+        proto: HTTP/2.0
+        proto_major: 2
+        proto_minor: 0
+        content_length: -1
+        uncompressed: true
+        body: '{"tenants":[{"tenant_id":"b595986f-14ec-4b02-a1dc-92e0b510ad4e","tenant_name":"redacted-tenant-1","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","environment_tag":"development","locality":"sus","created_at":"2026-06-30T07:19:42.753Z"},{"tenant_id":"3c793c21-6e2b-4933-8b74-a49a2ac10fc9","tenant_name":"tenant-t44zk6h","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","environment_tag":"development","locality":"sus","created_at":"2026-06-30T05:20:43.869Z"},{"tenant_id":"a99280f4-01bf-43bd-98ab-b36b500f0e61","tenant_name":"tenant-6c9edz8","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","environment_tag":"development","locality":"sus","created_at":"2026-06-30T05:20:43.713Z"},{"tenant_id":"6eb3ce8e-25e9-4dd7-ab99-928cbcf615a9","tenant_name":"tenant-ht94hus","domain":"redacted-tenant.test.auth0.com","environment":"SUS-1","environment_tag":"development","locality":"sus","created_at":"2026-06-30T05:20:43.671Z"},{"tenant_id":"4b820dce-d682-46c3-9d18-c6b09aa97b63","tenant_name":"redacted-tenant-2","domain":"redacted-tenant.test.auth0.com","environment":"stage-space-aws-0227","locality":"virginia","created_at":"2026-06-29T23:24:43.586Z"}],"next":"Fe26.2*PAG_1782345236*0f8b5236e09b33c0d86c27e835ec215f3f6c8e3bfbe49c1c464672ea2bcbbe7f*fuwTZNaCL0fA36Ptfnu1sg*ISJUJoEL2CUTFzdqtyJcs8IS50hddU7C_7CTubnqoVTeWW9DQ_u8JOTKVkdVGGH-Tr8UrsnnNDjItU02F28YQj66v84j73l6gyMIPV4uBgc5ptcusgv3IfOQCW6o8HOtEd5hfkfYXZEAGUSvKVZMOw*1782894412625*9d3678e3af63c79b7ea17b6dee0d05b485032a2a01e7411e362630217fbf0a81*l3JzE3ANzmVVtw5PY8jmjYcayI8Rc2PF8taEi8kFErM"}'
+        headers:
+            Alt-Svc:
+                - h3=":443"; ma=86400
+            Cache-Control:
+                - no-cache
+            Cf-Cache-Status:
+                - DYNAMIC
+            Cf-Ray:
+                - a13bc9ddcec2123b-DEL
+            Content-Type:
+                - application/json; charset=utf-8
+            Date:
+                - Tue, 30 Jun 2026 08:26:52 GMT
+            Server:
+                - cloudflare
+            Strict-Transport-Security:
+                - max-age=10368000; includeSubDomains
+            Vary:
+                - accept-encoding
+            X-Auth0-L:
+                - "0.021"
+            X-Content-Type-Options:
+                - nosniff
+            X-Ratelimit-Limit:
+                - "15"
+            X-Ratelimit-Remaining:
+                - "14"
+            X-Ratelimit-Reset:
+                - "1782808013"
+        status: 200 OK
+        code: 200
+        duration: 311.824ms

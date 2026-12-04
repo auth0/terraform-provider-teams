@@ -1,0 +1,49 @@
+# Dependabot opens one grouped pull request per ecosystem group, so related
+# packages move together. Updates that cannot be grouped, such as a major version
+# bump of an unrelated module, still arrive as their own pull request.
+#
+# Dependabot cannot update version numbers that are written as plain values:
+#   - the golangci-lint version (GOLANGCI_LINT_VERSION in the Makefile and
+#     `version` in .github/workflows/lint.yml)
+#   - the GoReleaser version (lint.yml and release.yml)
+#   - the Terraform matrix in .github/workflows/test.yml
+# Bump these by hand when you update the related action.
+version: 2
+updates:
+  - package-ecosystem: "gomod"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    groups:
+      terraform-plugin:
+        patterns:
+          - "github.com/hashicorp/terraform-plugin-*"
+      auth0:
+        patterns:
+          - "github.com/auth0/*"
+      golang-x:
+        patterns:
+          - "golang.org/x/*"
+      go-dependencies:
+        update-types:
+          - "minor"
+          - "patch"
+
+  # The documentation generator lives in its own module.
+  - package-ecosystem: "gomod"
+    directory: "/tools"
+    schedule:
+      interval: "daily"
+    groups:
+      tools:
+        patterns:
+          - "*"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    groups:
+      github-actions:
+        patterns:
+          - "*"

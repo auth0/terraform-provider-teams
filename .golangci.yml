@@ -1,0 +1,94 @@
+version: "2"
+
+run:
+  timeout: 5m
+
+formatters:
+  enable:
+    - gofmt
+    - goimports
+
+linters:
+  enable:
+    - govet
+    - staticcheck
+    - errcheck
+    - unused
+    - misspell
+    - revive
+    - gosec
+    - gocritic
+    - ineffassign
+    - unconvert
+    - unparam
+    - errorlint
+    - nilerr
+    - bodyclose
+    - prealloc
+    - exhaustive
+    - copyloopvar
+    - noctx
+    - whitespace
+    - errname
+    - errchkjson
+    - forcetypeassert
+    - nilnil
+    - nolintlint
+    - wastedassign
+    - contextcheck
+    - durationcheck
+    - intrange
+    - predeclared
+    - dupword
+    - tparallel
+    - thelper
+    - usetesting
+    - makezero
+    - asasalint
+    - reassign
+    - modernize
+
+  settings:
+    revive:
+      rules:
+        - name: blank-imports
+        - name: context-as-argument
+        - name: dot-imports
+        - name: error-return
+        - name: error-strings
+        - name: increment-decrement
+        - name: var-declaration
+        - name: range
+        - name: receiver-naming
+        - name: time-naming
+        - name: unexported-return
+        - name: indent-error-flow
+        - name: errorf
+        - name: empty-block
+        - name: superfluous-else
+        - name: unreachable-code
+
+    gocritic:
+      enabled-checks:
+        - sloppyReassign
+        - rangeValCopy
+        - appendCombine
+        - unnecessaryBlock
+
+    exhaustive:
+      default-signifies-exhaustive: true
+
+    gosec:
+      excludes:
+        - G101
+        - G104
+
+  exclusions:
+    rules:
+      - path: _test\.go
+        linters:
+          - errcheck
+          - gosec
+          - unparam
+          - gocritic
+          - prealloc
