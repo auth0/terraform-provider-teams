@@ -14,7 +14,7 @@ permissions:
 jobs:
   govulncheck:
     name: Vulnerabilities Scan
-    runs-on: ubuntu-22.04-2cpu-8ram-75ssd
+    runs-on: ubuntu-latest
     steps:
       - name: Scan for vulnerabilities in go code
         uses: golang/govulncheck-action@032d45514ae346b1db93c04b0c90b841c370344f # v1.1.0
