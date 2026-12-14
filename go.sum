@@ -9,8 +9,8 @@ github.com/agext/levenshtein v1.2.3/go.mod h1:JEDfjyjHDjOF/1e4FlBE/PkbqA9OfWu2ki
 github.com/apparentlymart/go-textseg/v12 v12.0.0/go.mod h1:S/4uRK2UtaQttw1GenVJEynmyUenKwP++x/+DdGV/Ec=
 github.com/apparentlymart/go-textseg/v15 v15.0.0 h1:uYvfpb3DyLSCGWnctWKGj857c6ew1u1fNQOlOtuGxQY=
 github.com/apparentlymart/go-textseg/v15 v15.0.0/go.mod h1:K8XmNZdhEBkdlyDdvbmmsvpAG721bKi0joRfFdHIWJ4=
-github.com/auth0/teams-go v0.0.0-20261130085518-9dd8563109ac h1:TA0suPAh2S6QCbywg0f9pkvZKYifonBZUWgkJU06bJM=
-github.com/auth0/teams-go v0.0.0-20261130085518-9dd8563109ac/go.mod h1:vYM0Cna5UoGtfhvQjs0A8iFuOGnnJPPLEOjEAKeauhc=
+github.com/auth0/teams-go v1.0.0-beta.0 h1:gP0YWh7b7+oyPQJGdE4AeWQ6141I0JbLIaolZv/Ps7g=
+github.com/auth0/teams-go v1.0.0-beta.0/go.mod h1:iu5L6qzwI1KAL8ZrcFd3y97LDlpL4qX/Au9h0ltnsiA=
 github.com/bufbuild/protocompile v0.14.1 h1:iA73zAf/fyljNjQKwYzUHD6AD4R8KMasmwa/FBatYVw=
 github.com/bufbuild/protocompile v0.14.1/go.mod h1:ppVdAIhbr2H8asPk6k4pY7t9zB1OU5DoEw9xY/FUi1c=
 github.com/cespare/xxhash/v2 v2.3.0 h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs=

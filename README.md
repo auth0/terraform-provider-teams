@@ -44,7 +44,7 @@ terraform {
   required_providers {
     teams = {
       source  = "auth0/teams"
-      version = ">= 0.1.0"
+      version = "1.0.0-beta.0"
     }
   }
 }

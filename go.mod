@@ -3,7 +3,7 @@ module github.com/auth0/terraform-provider-teams
 go 1.26.0
 
 require (
-	github.com/auth0/teams-go v0.0.0-20261130085518-9dd8563109ac
+	github.com/auth0/teams-go v1.0.0-beta.0
 	github.com/hashicorp/terraform-plugin-framework v1.19.0
 	github.com/hashicorp/terraform-plugin-framework-validators v0.19.0
 	github.com/hashicorp/terraform-plugin-go v0.31.0
