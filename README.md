@@ -1,3 +1,5 @@
+![Auth0 Teams Terraform Provider](https://cdn.auth0.com/website/cdts/banners/terraform-provider-teams-banner.png)
+
 <div align="center">
   <h1>Auth0 Teams Terraform Provider</h1>
 
