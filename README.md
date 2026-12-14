@@ -1,3 +1,5 @@
+![Auth0 Teams Terraform Provider](https://cdn.auth0.com/website/cdts/banners/terraform-provider-teams-banner.png)
+
 <div align="center">
   <h1>Auth0 Teams Terraform Provider</h1>
 
@@ -44,7 +46,7 @@ terraform {
   required_providers {
     teams = {
       source  = "auth0/teams"
-      version = ">= 0.1.0"
+      version = "1.0.0-beta.0"
     }
   }
 }
